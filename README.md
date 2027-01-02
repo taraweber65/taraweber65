@@ -1,6 +1,6 @@
-### Hi, taraweber65 here 👋
+### Hi, Tara Weber here 👋
 
-Developer by day, debugger by night — reading more source lately. Based in Tarakan.
+Developer by day, debugger by night — reading more source lately. Based in Tarakan, Indonesia.
 
 <table>
   <tr>
@@ -12,9 +12,9 @@ Developer by day, debugger by night — reading more source lately. Based in Tar
         <li>🌍 Based in Tarakan</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Nim-0f766e?style=for-the-badge&logo=nim&logoColor=white" alt="Nim" />
-        <img src="https://img.shields.io/badge/nimble-0f766e?style=for-the-badge&logoColor=white" alt="nimble" />
-        <img src="https://img.shields.io/badge/karax-0f766e?style=for-the-badge&logoColor=white" alt="karax" />
+        <img src="https://img.shields.io/badge/FastAPI-3e91df?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Pydantic-3e91df?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
+        <img src="https://img.shields.io/badge/SQLAlchemy-3e91df?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -26,15 +26,15 @@ Developer by day, debugger by night — reading more source lately. Based in Tar
 
 **Currently**
 
-- 🧵 gluing two systems that refuse to talk
-- 📊 building dashboards nobody reads
-- 🍵 refilling the glass
+- 🐛 chasing a bug that only shows up on Fridays
+- 🍜 noodles as a reward
+- 🧭 mapping a codebase I inherited
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/taraweber65?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/taraweber65"><img src="https://img.shields.io/badge/GitHub-@taraweber65-0f766e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/taraweber65"><img src="https://img.shields.io/badge/GitHub-@taraweber65-3e91df?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>Drop a star if any of my repos helps you.</sub>
+<sub>Good to have you here — always happy to pair on something concrete.</sub>
